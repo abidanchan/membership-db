@@ -1,0 +1,47 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build output
+dist/
+dist-ssr/
+
+# Dependencies
+node_modules/
+
+# Environment files
+.env*
+!.env.example
+.env.prod
+.env.local
+.env.dev
+
+# Editor directories and files
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.local
+
+# Tooling caches
+.bolt/
+.vercel/
+docker/volume/
+
+# Supabase artifacts
+supabase/.temp/*
+# Ignore Supabase auto-generated migration files
+supabase/migrations/*.sql
+
+# Database dumps
+*.sql
